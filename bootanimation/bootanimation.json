@@ -50,6 +50,14 @@
       "preview": "pac.png"
     },
     {
+      "id": "pulse",
+      "name": "Pulse",
+      "file": "bootanimation_pulse.zip",
+      "size": 20256516,
+      "sha256": "d56615672b18afdb8ef7c25c2396932b3c781f2d154f155d2e84c5e5b2ae6928",
+      "preview": "pulse.png"
+    },
+    {
       "id": "valorant",
       "name": "Valorant",
       "file": "bootanimation_valorant.zip",
