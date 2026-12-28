@@ -106,6 +106,14 @@
       "preview": "terminal.png"
     },
     {
+      "id": "tide",
+      "name": "Tide",
+      "file": "bootanimation_tide.zip",
+      "size": 11726777,
+      "sha256": "6cfaaaabca0786881a930cee3b1fb5fc88c231ea14ab6d2557e700a5688202eb",
+      "preview": "tide.png"
+    },
+    {
       "id": "trace",
       "name": "Trace",
       "file": "bootanimation_trace.zip",
