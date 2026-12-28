@@ -2,6 +2,14 @@
   "version": 1,
   "bootanimations": [
     {
+      "id": "aurora",
+      "name": "Aurora",
+      "file": "bootanimation_aurora.zip",
+      "size": 26476355,
+      "sha256": "e4b169d97ed9861fec47950577b7127a8d19e8bb9bb9aa9491e4f9f94b720513",
+      "preview": "aurora.png"
+    },
+    {
       "id": "ctos",
       "name": "ctOS",
       "file": "bootanimation_ctos.zip",
