@@ -34,36 +34,12 @@
       "preview": "google.png"
     },
     {
-      "id": "neon",
-      "name": "Neon",
-      "file": "bootanimation_neon.zip",
-      "size": 10845658,
-      "sha256": "75ee8ff09fcdd4b5a183f257f8e5bfa31e00be46f57f9705a47578cb8a498a02",
-      "preview": "neon.png"
-    },
-    {
       "id": "pac",
       "name": "PAC-ROM",
       "file": "bootanimation_pac.zip",
       "size": 7182238,
       "sha256": "55899331a2570592a466431e4415b47a3dcdf2805232f43bd10aec69b32c4d87",
       "preview": "pac.png"
-    },
-    {
-      "id": "prism",
-      "name": "Prism (Evolution X)",
-      "file": "bootanimation_prism.zip",
-      "size": 31328754,
-      "sha256": "db96c2a414d57146935aa262c1150a8de34d6a076ae5ebe1269608fb2c12bf0b",
-      "preview": "prism.png"
-    },
-    {
-      "id": "prism_dynamic",
-      "name": "Dynamic Prism (Evolution X)",
-      "file": "bootanimation_prism_dynamic.zip",
-      "size": 27449379,
-      "sha256": "b1279b450cb7f7b138bb43b9a9f0de7d4a6c4d23f8fb3274d954cbc610913c33",
-      "preview": "prism_dynamic.png"
     },
     {
       "id": "valorant",
