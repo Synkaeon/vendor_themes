@@ -50,6 +50,14 @@
       "preview": "du.png"
     },
     {
+      "id": "flip",
+      "name": "Flip",
+      "file": "bootanimation_flip.zip",
+      "size": 11576327,
+      "sha256": "b1c864a10036c945ef4017bff8c54bafc7ef014af619d693169239559c71028a",
+      "preview": "flip.png"
+    },
+    {
       "id": "glitch",
       "name": "Glitch",
       "file": "bootanimation_glitch.zip",
