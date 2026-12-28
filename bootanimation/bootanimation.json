@@ -112,6 +112,14 @@
       "size": 7223104,
       "sha256": "24ac9b2cb306a3946f84af28fcd848313b127152d6e4cbf36432d00225d83104",
       "preview": "valorant.png"
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "file": "bootanimation_warp.zip",
+      "size": 24246174,
+      "sha256": "c157e133628b76a01beff9e73fcbc5f1c01c7f558d44ef91ae9b0fa313ef27f1",
+      "preview": "warp.png"
     }
   ]
 }
