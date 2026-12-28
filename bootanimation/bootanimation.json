@@ -50,6 +50,14 @@
       "preview": "du.png"
     },
     {
+      "id": "glitch",
+      "name": "Glitch",
+      "file": "bootanimation_glitch.zip",
+      "size": 35491412,
+      "sha256": "e01d2e11b4ea08494d513a7cfa0b8dd38e4e6f2e56b3b97b84b6b70d961b6b18",
+      "preview": "glitch.png"
+    },
+    {
       "id": "google",
       "name": "Google",
       "file": "bootanimation_google.zip",
