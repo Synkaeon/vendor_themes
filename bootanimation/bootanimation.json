@@ -18,6 +18,14 @@
       "preview": "cyberpunk.png"
     },
     {
+      "id": "daylight",
+      "name": "Daylight",
+      "file": "bootanimation_daylight.zip",
+      "size": 6310574,
+      "sha256": "5e26dcf6a65f10a1338e2a0750b8e64355934323443370cab7e7352a6f814a2c",
+      "preview": "daylight.png"
+    },
+    {
       "id": "du",
       "name": "Dirty Unicorns",
       "file": "bootanimation_du.zip",
