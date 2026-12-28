@@ -98,6 +98,14 @@
       "preview": "stardust.png"
     },
     {
+      "id": "terminal",
+      "name": "Terminal",
+      "file": "bootanimation_terminal.zip",
+      "size": 23861172,
+      "sha256": "3efdc2c18b81114580989f2592e7553c83ecb53d32737b7b6113387b1e52a9e2",
+      "preview": "terminal.png"
+    },
+    {
       "id": "trace",
       "name": "Trace",
       "file": "bootanimation_trace.zip",
