@@ -82,6 +82,14 @@
       "preview": "pulse.png"
     },
     {
+      "id": "stardust",
+      "name": "Stardust",
+      "file": "bootanimation_stardust.zip",
+      "size": 46304509,
+      "sha256": "118597e13a7e9a5cf3193e8b2ee75330919f54aa43e95b5f319f2cd612017882",
+      "preview": "stardust.png"
+    },
+    {
       "id": "valorant",
       "name": "Valorant",
       "file": "bootanimation_valorant.zip",
