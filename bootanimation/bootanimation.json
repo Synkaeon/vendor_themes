@@ -34,6 +34,14 @@
       "preview": "daylight.png"
     },
     {
+      "id": "dots",
+      "name": "Dots",
+      "file": "bootanimation_dots.zip",
+      "size": 27371946,
+      "sha256": "7e3966962775ff3fb92b3f275cf4a4cec77daff62899be047ed776b72a168080",
+      "preview": "dots.png"
+    },
+    {
       "id": "du",
       "name": "Dirty Unicorns",
       "file": "bootanimation_du.zip",
