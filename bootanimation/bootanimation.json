@@ -34,6 +34,14 @@
       "preview": "google.png"
     },
     {
+      "id": "halo",
+      "name": "Halo",
+      "file": "bootanimation_halo.zip",
+      "size": 11616305,
+      "sha256": "615f07752922683deeb5b6258967da39dc414e489c130e06c8fb491c5fc08555",
+      "preview": "halo.png"
+    },
+    {
       "id": "pac",
       "name": "PAC-ROM",
       "file": "bootanimation_pac.zip",
