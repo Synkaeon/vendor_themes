@@ -90,6 +90,14 @@
       "preview": "stardust.png"
     },
     {
+      "id": "trace",
+      "name": "Trace",
+      "file": "bootanimation_trace.zip",
+      "size": 10566500,
+      "sha256": "80752d5d5a68bf77eaf46bde5e19382a7af2d03f8bbb6cc35bb50fb45b8f1a49",
+      "preview": "trace.png"
+    },
+    {
       "id": "valorant",
       "name": "Valorant",
       "file": "bootanimation_valorant.zip",
