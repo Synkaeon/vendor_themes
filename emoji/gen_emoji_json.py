@@ -26,7 +26,7 @@ PREVIEW_DIR = os.path.join(DIR, "preview")
 MAX_BYTES = 128 * 1024 * 1024
 MAX_PREVIEW_BYTES = 1024 * 1024
 # The cards and the notification of the picker: PREVIEW_EMOJI in EmojiController.kt and
-# emoji_preview_sample in synkaeon_strings.xml of SynkLab. Keep them the same.
+# emoji_preview_sample in synkaeon_strings.xml of AeonLab. Keep them the same.
 PREVIEW_TEXT = (
     "\U0001F600\U0001F60D\U0001F389\u2764\uFE0F\U0001F44D"
     " \U0001F44D\U0001F3FD\U0001F3F3\uFE0F\u200D\U0001F308"
