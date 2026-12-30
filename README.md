@@ -1,76 +1,57 @@
-# AxThemeStore Themes Repository
+# Synkaeon Theme Repository
 
-Official theme repository for AxionOS Theme Store application.
+Downloadable styles for Synkaeon. [Theme Store][1] and [Aeon Lab][2] read the lists here, so new
+styles arrive without a system update.
 
-## Repository Structure
+## What's here
 
-```
-AxThemeStore_themes_repository/
-├── apks/                    # Theme APK files
-│   ├── IconPackAcherusUnified.apk
-│   ├── IconPackGradiconUnified.apk
-│   ├── IconPackLornUnified.apk
-│   └── IconPackPUIUnified.apk
-├── previews/                # Preview images for themes
-│   ├── acherus_preview.png
-├── docs/                    # Documentation
-│   └── CONTRIBUTING.md     # Contribution guidelines
-└── themes.json             # Theme metadata catalog
-```
+| Folder | Styles | Opened by | Files | Overlay category (`android.theme.customization.`) | Limit |
+|---|---|---|---|---|---|
+| `backgestures` | Back gesture arrows | Theme Store | `.apk` | `back_gesture` | 4 MiB |
+| `batterystyles` | Battery icon themes | Theme Store | `.apk` | `battery_style` | 4 MiB |
+| `charginganimations` | Charging animations | Theme Store | `.apk` | `charging_animation` | 16 MiB |
+| `iconpacks` | Icon packs | Theme Store | `.apk` | `icon_pack.*` | 4 MiB |
+| `signalicons` | Signal icons | Theme Store | `.apk` | `signal_icon` | 4 MiB |
+| `wifiicons` | Wi-Fi icons | Theme Store | `.apk` | `wifi_icon` | 4 MiB |
+| `bootanimation` | Boot animations | Aeon Lab | `.zip` | | 100 MiB |
+| `emoji` | Emoji fonts | Aeon Lab | `.ttf`, `.otf` | | 128 MiB |
 
-## Theme Catalog Format
+Each folder has a list with the same name, such as `wifiicons/wifiicons.json`. It holds the name,
+size and SHA-256 of every file, and a download that doesn't match its size or checksum is refused.
+GitHub doesn't take files over 100 MB, whatever the limit of the folder is.
 
-The `themes.json` file follows this structure:
+## Adding a style
 
-```json
-{
-  "version": 2,
-  "lastUpdated": "ISO 8601 timestamp",
-  "repository": {
-    "name": "Repository name",
-    "description": "Repository description",
-    "maintainer": "Maintainer name",
-    "baseUrl": "Base URL for assets"
-  },
-  "components": [...],
-  "categories": [...],
-  "themes": [...]
-}
-```
+1. Put the file in its folder. Use only letters, digits, `.`, `_` and `-` in the name.
+2. Run the script of that folder from the root of the repository, for example:
 
-## Adding New Themes
+   ```bash
+   python3 wifiicons/gen_wifiicons_json.py
+   ```
 
-1. Place APK file in `apks/` directory
-2. Add preview image (1920x1080 recommended) to `previews/` directory
-3. Update `themes.json` with theme metadata
-4. Follow naming convention: `IconPack{Name}Unified.apk`
-5. Ensure all URLs point to correct GitHub raw content URLs
+3. Check the name it gave the style in the list. You can edit it by hand, and the script keeps it.
+4. Commit the file and the list together. Raise the `versionCode` when you update an overlay.
 
-## Preview Image Guidelines
+The scripts need:
 
-- **Resolution**: 1920x1080 (16:9 aspect ratio)
-- **Format**: PNG or JPEG
-- **Content**: Show key features of the theme (status bar, quick settings, etc.)
-- **Naming**: `{theme_id}_preview.png`
+- **Overlays:** `aapt2`, from `$AAPT2` or `PATH`
+- **Boot animations:** Pillow, to make a preview when there is none
+- **Emoji:** fontTools, to make the small preview font
 
-## Component IDs
+Some styles have rules of their own:
 
-Supported component IDs for unified themes:
-- `android` - Android framework icons
-- `systemui` - System UI icons
-- `wifi` - WiFi indicator icons
-- `signal` - Mobile signal icons
-- `battery` - Battery indicator icons
+- **Icon packs** are one overlay for each part. Their package names differ only in the last segment
+  (`com.android.theme.icon_pack.<id>.<part>`), and every pack needs one in the
+  `icon_pack.android` category.
+- **Boot animations** are named `bootanimation_<id>.zip`, with an `<id>` in lower case letters,
+  digits and `_`. The zip must be stored without compression. The preview is `<id>.png`.
 
-## Version History
+## Credits
 
-- **v2** (2025-12-12): Added Gradicon, Lorn, and PUI themes. Reorganized repository structure.
-- **v1** (2025-12-09): Initial release with Acherus theme and UI styles.
+The styles belong to their authors, so check the license of each before using it elsewhere. The
+layout of the lists and most of the scripts come from the
+[crDroid theme repository](https://github.com/crdroidandroid/android_vendor_themes), and this
+repository started from the theme repository of AxionOS.
 
-## License
-
-Themes are provided by their respective authors. Please check individual theme licenses.
-
-## Contributing
-
-See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines on submitting new themes.
+[1]: https://github.com/Synkaeon/packages_apps_ThemeStore
+[2]: https://github.com/Synkaeon/packages_apps_AeonLab
